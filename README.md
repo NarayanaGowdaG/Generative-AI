@@ -1,4 +1,4 @@
-# AI Engineering in Kannada — Course Curriculum
+# AI Engineering  — Course Curriculum
 
 A beginner-friendly path from "what is AI?" to building RAG apps and AI agents. Every episode builds on the one before it.
 
