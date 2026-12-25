@@ -1,5 +1,6 @@
 import ollama
 
+# task: create a chatbot that can have a conversation with the user, using the ollama library and the llama3.2 model. The chatbot should be able to respond to user input and maintain context throughout the conversation.
 messages = [
     {
         "role": "system",
